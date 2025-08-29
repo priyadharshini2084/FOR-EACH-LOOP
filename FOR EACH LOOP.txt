@@ -1,0 +1,28 @@
+public class Main{
+public static void main (String[]args){
+ char[][]names ={
+ {'a','a','r','i','s','h'},
+ {'p','r','i','y','a'},
+ {'r','o','h','i','n', 'i'},
+ {'j','e','n','n','i'},
+ {'m','e','g','h','a'},
+ };
+ System.out.println ("Printing the content of the array names:");                     
+ for(char[] name:names){
+     System.out.println(name);
+ 
+}
+}
+}
+
+OUTPUT:
+Printing the content of the array names:
+aarish
+priya
+rohini
+jenni
+megha
+
+=== Code Execution Successful ===
+                                                                                  -----------------------------------------------------------
+
